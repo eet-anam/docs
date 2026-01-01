@@ -8,7 +8,7 @@
         
         
         <link rel="shortcut icon" href="img/favicon.ico">
-        <title>My Docs</title>
+        <title>eet-anam documentation</title>
         <link href="css/bootstrap-custom.min.css" rel="stylesheet">
         <link href="css/font-awesome.min.css" rel="stylesheet">
         <link href="css/base.css" rel="stylesheet">
@@ -27,11 +27,27 @@
 
                 <!-- Collapsed navigation -->
                 <div class="navbar-header">
-                    <a class="navbar-brand" href=".">My Docs</a>
+                    <!-- Expander button -->
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a class="navbar-brand" href=".">eet-anam documentation</a>
                 </div>
 
                 <!-- Expanded navigation -->
                 <div class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="active">
+                                <a href=".">Home</a>
+                            </li>
+                            <li >
+                                <a href="dist/">Distribution</a>
+                            </li>
+                        </ul>
 
                     <ul class="nav navbar-nav navbar-right">
                         <li>
@@ -39,6 +55,16 @@
                                 <i class="fa fa-search"></i> Search
                             </a>
                         </li>
+                            <li class="disabled">
+                                <a rel="next" >
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li >
+                                <a rel="prev" href="dist/">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
                     </ul>
                 </div>
             </div>
@@ -47,28 +73,27 @@
         <div class="container">
                 <div class="col-md-3"><div class="bs-sidebar hidden-print affix well" role="complementary">
     <ul class="nav bs-sidenav">
-        <li class="main active"><a href="#welcome-to-mkdocs">Welcome to MkDocs</a></li>
-            <li><a href="#commands">Commands</a></li>
-            <li><a href="#project-layout">Project layout</a></li>
+        <li class="main active"><a href="#welcome-to-eet-anam-by">Welcome to eet-anam by 石見銀山資料館</a></li>
+            <li><a href="#_1">展示システムについて</a></li>
+            <li><a href="#_3">作成した展示の呼び出し方法</a></li>
     </ul>
 </div></div>
                 <div class="col-md-9" role="main">
 
-<h1 id="welcome-to-mkdocs">Welcome to MkDocs</h1>
-<p>For full documentation visit <a href="https://mkdocs.org">mkdocs.org</a>.</p>
-<h2 id="commands">Commands</h2>
-<ul>
-<li><code>mkdocs new [dir-name]</code> - Create a new project.</li>
-<li><code>mkdocs serve</code> - Start the live-reloading docs server.</li>
-<li><code>mkdocs build</code> - Build the documentation site.</li>
-<li><code>mkdocs help</code> - Print this help message.</li>
-</ul>
-<h2 id="project-layout">Project layout</h2>
-<pre><code>mkdocs.yml    # The configuration file.
-docs/
-    index.md  # The documentation homepage.
-    ...       # Other markdown pages, images and other files.
-</code></pre></div>
+<h1 id="welcome-to-eet-anam-by">Welcome to eet-anam by 石見銀山資料館</h1>
+<p>バーチャル展示システムのプログラム更新情報を掲載するページしています。</p>
+<h2 id="_1">展示システムについて</h2>
+<p>WEBブラウザ上でマウスやキーボードを用いて3D空間上にバーチャル展示を作成できるツールです。</p>
+<h3 id="_2">スクリーンショット</h3>
+<p><img alt="" src="images/screen1.png" /></p>
+<h2 id="_3">作成した展示の呼び出し方法</h2>
+<h3 id="_4">デフォルトサーバの保存情報を用いる</h3>
+<p><code>ツールURL + ?s=[プロジェクト名]</code></p>
+<p><a href="https://eet-anam.github.io/mana/?s=ginzanemaki">アクセスURL例: https://eet-anam.github.io/mana/?s=ginzanemaki</a></p>
+<h3 id="url-t">自前サーバの保存情報を用いる：ツールURL + ?t=[プロジェクト名]</h3>
+<p><code>func-pages/source_server_url.txt</code>にサーバ情報を記載</p>
+<p><a href="https://eet-anam.github.io/mana/func-pages/source_server_url.txt">ファイルの記載例: https://eet-anam.github.io/mana/func-pages/source_server_url.txt</a></p>
+<p><a href="https://eet-anam.github.io/mana/?t=v2">アクセスURL例: https://eet-anam.github.io/mana/?t=v2</a></p></div>
         </div>
 
         <footer class="col-md-12">
@@ -151,5 +176,5 @@ docs/
 
 <!--
 MkDocs version : 1.0.4
-Build Date UTC : 2026-01-01 16:28:31
+Build Date UTC : 2026-01-01 17:12:04
 -->
